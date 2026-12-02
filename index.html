@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>وطني خط أحمر</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#f7f2e5,#dce9dc);font-family:Tahoma,Arial;color:#173f2d}
+main{max-width:850px;margin:auto;padding:22px 14px 45px}.head{text-align:center}.flag{font-size:54px}h1{font-size:clamp(30px,7vw,46px);margin:5px;color:#145b3b}.sub{color:#746345}.shelf{margin:24px auto;background:linear-gradient(90deg,#58351f,#98683c,#58351f);border:5px solid #c9a65b;border-radius:17px;padding:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:13px;box-shadow:0 12px 22px #35251555}
+.book{min-height:180px;text-decoration:none;color:#17452f;border:2px solid #e5d4a8;border-radius:8px 8px 4px 4px;padding:15px 8px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;box-shadow:5px 5px 8px #24170e77,inset 5px 0 8px #ffffff55;transition:.2s}
+.book:hover{transform:translateY(-5px)}.book b{background:#fff9e8;border:1px solid #c6b27e;border-radius:7px;padding:8px 4px;width:100%;line-height:1.6;font-size:14px}.book span{font-size:38px}.book small{font-size:11px}
+.b1{background:linear-gradient(110deg,#dcebd8,#9fc6a4)}.b2{background:linear-gradient(110deg,#f4e9c4,#d8c17e)}.b3{background:linear-gradient(110deg,#d9edf0,#9bc4ca)}.b4{background:linear-gradient(110deg,#eadcf0,#c4a9d1)}.b5{background:linear-gradient(110deg,#f2ddd5,#d8aa9c)}.b6{background:linear-gradient(110deg,#e4ebce,#b5c58f)}
+.hint{text-align:center;color:#fff2d3;font-size:13px;grid-column:1/-1}
+.envelope-wrap{display:flex;justify-content:center;margin:18px auto 22px}
+.envelope{position:relative;width:min(310px,90%);height:155px;border:2px solid #c9a65b;border-radius:10px;background:linear-gradient(145deg,#fffdf6,#e9dfc9);box-shadow:0 9px 18px #44331f33;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-decoration:none;color:#17452f;overflow:hidden}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(35deg,transparent 49.5%,#cdbb92 50%,transparent 50.5%),linear-gradient(-35deg,transparent 49.5%,#cdbb92 50%,transparent 50.5%);pointer-events:none}
+.envelope:after{content:"";position:absolute;top:-48px;width:190px;height:120px;background:#f5edda;border:1px solid #c9a65b;transform:rotate(45deg);z-index:0}
+.envelope>*{position:relative;z-index:1}.envelope b{background:#fffaf0;padding:5px 12px;border-radius:18px}.envelope small{color:#79694b}.seal{font-size:25px;background:#fffaf0;border:2px solid #b72b2b;border-radius:50%;padding:5px}
+.redline{background:#fff;border:2px solid #b52828;border-right:9px solid #b52828;border-radius:12px;padding:18px;text-align:center;color:#9e2020;font-size:20px;font-weight:bold;line-height:2}
+.thanks{margin:24px 0 0;padding:20px;text-align:center;background:#fffdf5;border:2px solid #c9a65b;border-radius:17px;line-height:1.9}.thanks h2{color:#145b3b;margin:5px}
+.panel{display:none;background:#fffdf5;border:2px solid #c9a65b;border-radius:17px;padding:19px;margin:20px 0;box-shadow:0 6px 15px #604b2922}.panel:target{display:block}.panel h2{margin-top:0;color:#145b3b}.back{display:inline-block;color:#145b3b;margin-top:15px;font-weight:bold}
+.question{border-top:1px solid #e6ddc9;padding:13px 0}.question p{font-weight:bold}.question label{display:block;margin:9px 0;padding:10px;background:#eef5eb;border-radius:10px;cursor:pointer}.question input{accent-color:#145b3b}
+textarea{width:100%;min-height:85px;border:1px solid #b6cbb8;border-radius:10px;padding:10px;font:inherit}.quote{background:#eaf3e9;padding:15px;border-radius:12px;text-align:center;font-weight:bold;line-height:1.9}
+@media(max-width:560px){.shelf{grid-template-columns:repeat(2,1fr);padding:12px;gap:10px}.book{min-height:165px}}
+.signature{margin-top:18px;color:#176b45;font-weight:800;font-size:1.05rem;letter-spacing:.2px}
+.question label.ok{background:#d7f0dc;outline:2px solid #2e8b57}.question label.no{background:#fde8e6;outline:2px solid #c0392b}.fb{font-weight:bold;margin:6px 0 0;min-height:1.6em}
+</style></head>
+<body><main>
+<header class="head"><div class="flag">🇸🇦</div><h1>وطني خط أحمر</h1><div class="sub">كتاب تفاعلي في الوعي والانتماء والمسؤولية</div><p class="quote">أمنه أمانة • والوعي حماية • والولاء عهد</p>
+<div class="envelope-wrap"><a class="envelope" href="#redline" aria-label="افتحي الظرف"><span class="seal">🇸🇦</span><b>ظرف الرسالة الوطنية</b><small>اضغطي لفتح الظرف</small></a></div></header>
+<section id="redline" class="panel"><h2>✉️ رسالة وطنية</h2><div class="redline">وطني خط أحمر 🇸🇦<br>أمنه أمانة، واستقراره مسؤولية، والولاء له عهد.</div><p>كوني واعية، لا تنشري الشائعات، وكوني دائمًا مصدر فخر لوطنك.</p><a class="back" href="#">↩ العودة إلى الظرف والكتب</a></section>
+<nav class="shelf" aria-label="اختاري كتابًا">
+<a class="book b1" href="#identity"><span>🪪</span><b>هويتي وانتمائي</b><small>اضغطي لفتح الكتاب</small></a>
+<a class="book b2" href="#security"><span>🛡️</span><b>أمن وطني مسؤوليتي</b><small>اضغطي لفتح الكتاب</small></a>
+<a class="book b3" href="#awareness"><span>🔎</span><b>وعيي يحمي وطني</b><small>اضغطي لفتح الكتاب</small></a>
+<a class="book b4" href="#leadership"><span>👑</span><b>قيادتي ورموز وطني</b><small>اضغطي لفتح الكتاب</small></a>
+<a class="book b5" href="#achievement"><span>🏆</span><b>إنجازات وطنية</b><small>اضغطي لفتح الكتاب</small></a>
+<a class="book b6" href="#pledge"><span>💚</span><b>عهدي لوطني</b><small>اضغطي لفتح الكتاب</small></a>
+<div class="hint">اختاري أي كتاب من الرف لعرض محتواه</div></nav>
+<section id="identity" class="panel"><h2>🪪 هويتي وانتمائي</h2><p>الانتماء للوطن يظهر في احترام أنظمته، والمحافظة على ممتلكاته، والعمل بإخلاص لخدمته.</p><div class="question"><p>اختاري السلوك الذي يعبر عن الانتماء:</p><label><input type="radio" name="q1"> المحافظة على الممتلكات العامة</label><label><input type="radio" name="q1"> الإضرار بالمرافق</label></div><a class="back" href="#">↩ العودة إلى رف الكتب</a></section>
+<section id="security" class="panel"><h2>🛡️ أمن وطني مسؤوليتي</h2><p>الأمن مسؤولية مشتركة، ويبدأ بالوعي والالتزام واحترام الأنظمة.</p><div class="question"><p>شاهدتِ سلوكًا يهدد سلامة الآخرين، ماذا تفعلين؟</p><label><input type="radio" name="q2"> أبلغ الجهة المختصة بطريقة مسؤولة</label><label><input type="radio" name="q2"> أنشر المقطع دون تحقق</label></div><a class="back" href="#">↩ العودة إلى رف الكتب</a></section>
+<section id="awareness" class="panel"><h2>🔎 وعيي يحمي وطني</h2><p>لا تعيدي نشر الأخبار أو الرسائل قبل التحقق من مصدرها؛ فالمعلومة غير الموثوقة قد تثير القلق وتضر بالمجتمع.</p><div class="question"><p>وصلتك رسالة مجهولة عن حدث أمني، ما التصرف الصحيح؟</p><label><input type="radio" name="q3"> أتحقق من المصادر الرسمية ولا أعيد نشرها</label><label><input type="radio" name="q3"> أرسلها للجميع بسرعة</label></div><a class="back" href="#">↩ العودة إلى رف الكتب</a></section>
+<section id="leadership" class="panel"><h2>👑 قيادتي ورموز وطني</h2><p>نعتز بقيادتنا ورموز وطننا، ونعبّر عن ذلك بالاحترام والالتزام والعمل الإيجابي.</p><div class="question"><p>كيف نترجم الاعتزاز بالوطن إلى سلوك؟</p><label><input type="radio" name="q4"> بالعمل بإتقان واحترام الأنظمة</label><label><input type="radio" name="q4"> بالاكتفاء بالشعارات دون عمل</label></div><a class="back" href="#">↩ العودة إلى رف الكتب</a></section>
+<section id="achievement" class="panel"><h2>🏆 إنجازات وطنية</h2><p>تزدهر المملكة بعطاء أبنائها وبناتها، وبالعمل والمعرفة والابتكار.</p><div class="question"><p>ما دور الفرد في مواصلة مسيرة الإنجاز؟</p><label><input type="radio" name="q5"> التعلم والمبادرة وخدمة المجتمع</label><label><input type="radio" name="q5"> عدم الاهتمام بالتطوير</label></div><a class="back" href="#">↩ العودة إلى رف الكتب</a></section>
+<section id="pledge" class="panel"><h2>💚 عهدي لوطني</h2><p>اكتبي عهدكِ لوطنك:</p><textarea placeholder="أعاهد وطني أن..."></textarea><p class="quote">وطني أمانة في أعناقنا، وحبه يظهر في أفعالنا 🇸🇦</p><a class="back" href="#">↩ العودة إلى رف الكتب</a></section>
+<section class="thanks"><div>💚</div><h2>شكرًا لمن فتحت الكتب</h2><p>شكرًا لكل من خصصت من وقتها لحضور هذه المساحة الوطنية التفاعلية، وشاركتنا الوعي والانتماء.</p><strong>بكنّ يزهر الوعي، وبحب الوطن نسمو 🇸🇦</strong><p class="signature">إعداد وتنفيذ: آمنة شعبي</p></section>
+<script>
+document.querySelectorAll('.question').forEach(function(q){
+  var labels=q.querySelectorAll('label'), fb=document.createElement('p');
+  fb.className='fb'; q.appendChild(fb);
+  labels.forEach(function(l,i){
+    l.querySelector('input').addEventListener('change',function(){
+      labels.forEach(function(x){x.classList.remove('ok','no');});
+      if(i===0){l.classList.add('ok');fb.style.color='#1f7a45';fb.textContent='إجابة صحيحة، أحسنتِ 🇸🇦';}
+      else{l.classList.add('no');labels[0].classList.add('ok');fb.style.color='#b52828';fb.textContent='الاختيار الأنسب هو الموضَّح باللون الأخضر 💚';}
+    });
+  });
+});
+</script>
+</main></body></html>
